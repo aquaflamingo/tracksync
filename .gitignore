@@ -1,0 +1,30 @@
+# Compiled binaries/executable files
+/tracksync
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Go test coverage files
+*.out
+
+# Local configuration
+/tracksync.json
+
+# Operating System files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.opencode
